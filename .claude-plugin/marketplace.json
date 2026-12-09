@@ -1,0 +1,12 @@
+{
+  "name": "iimjobs-qa",
+  "description": "QA tooling for the iimjobs and Hirist mobile apps.",
+  "owner": { "name": "iimjobs QA" },
+  "plugins": [
+    {
+      "name": "sanity",
+      "source": "./plugins/sanity",
+      "description": "Sanity test cases from the PRD and the branch diff, plus ValueKey and impact checks."
+    }
+  ]
+}

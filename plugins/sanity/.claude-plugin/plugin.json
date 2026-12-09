@@ -1,0 +1,7 @@
+{
+  "name": "sanity",
+  "version": "0.2.0",
+  "description": "Test cases for the iimjobs/Hirist Flutter app from a Jira story (every PRD, prototype and decision in it), the production product reference and the branch diff, plus release risks, source conflicts, ValueKey checks and impact on other screens.",
+  "author": { "name": "iimjobs QA" },
+  "keywords": ["testing", "flutter", "qa", "sanity", "prd", "jira"]
+}
